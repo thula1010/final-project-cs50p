@@ -1,3 +1,3 @@
 import emoji
 word = input("Input: ")
-print("Output: ", emoji.emojize(word))
+print("Output: ", emoji.emojize(word, language="alias"))
