@@ -2,4 +2,4 @@
 -- Hiroshige’s prints were created in Japan’s “Edo period,” referencing the eastern capital city of Edo, now Tokyo.
 SELECT COUNT("english_title")
 FROM "views"
-WHERE "english_title" LIKE "%Eastern Capital%";
+WHERE "english_title" LIKE "%Eastern Capital%" AND "artist"='Hiroshige';

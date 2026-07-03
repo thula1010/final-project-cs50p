@@ -2,4 +2,4 @@
 -- Though all of Hokusai’s prints focused on Mt. Fuji, in how many did “Fuji” make it into the title?
 SELECT COUNT("english_title")
 FROM "views"
-WHERE "english_title" LIKE "%Fuji%";
+WHERE "english_title" LIKE "%Fuji%" AND "artist"='Hokusai';
