@@ -3,5 +3,5 @@
 -- Include latitude, longitude, and surface temperature columns.
 SELECT "latitude", "longitude", "0m"
 FROM "normals"
-ORDER BY "0m" DESC, "latitude" ASC
+ORDER BY "0m" ASC, "latitude" ASC
 LIMIT 10;
