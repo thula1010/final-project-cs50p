@@ -2,5 +2,5 @@
 -- Sort the results alphabetically by first name, then by last name.
 SELECT "first_name", "last_name"
 FROM "players"
-WHERE "throws"='R'
-ORDER BY "first_name" ASC, "last_name" ASC;
+WHERE "bats"='R'
+ORDER BY "first_name" ASC, "last_name" ASC limit 5;
