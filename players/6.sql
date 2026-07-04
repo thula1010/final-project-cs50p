@@ -2,5 +2,5 @@
 -- Sort the results first by debut date—from most recent to oldest—then alphabetically by first name, followed by last name.
 SELECT "first_name", "last_name", "debut"
 FROM "players"
-WHERE "birth_state"='PA'
-ORDER BY "debut" DESC, "first_name" ASC, "last_name" ASC;
+WHERE "birth_city"='Pittsburgh' AND "birth_state"='PA'
+ORDER BY "debut" DESC, "first_name" ASC, "last_name" ASC LIMIT 5;
